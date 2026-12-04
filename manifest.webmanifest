@@ -1,0 +1,10 @@
+{
+ "name": "Donald Shop",
+ "short_name": "Donald Shop",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#0B1020",
+ "description": "Accessoires, audio et montres à Calavi",
+ "icons": []
+}
