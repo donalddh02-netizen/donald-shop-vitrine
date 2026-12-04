@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>À propos — Donald Shop</title><meta name="description" content="Donald Shop, boutique d'accessoires et d'électronique à Calavi, Bénin. Sélection testée, livraison locale, paiement à la livraison.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css"><link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B1020"></head><body><div class="topbar"><div class="wrap"><span>Livraison à Calavi · Hervier &amp; campus</span><span>Paiement à la livraison</span><span>Commande par WhatsApp</span></div></div>
+<header class="sticky"><div class="wrap hd">
+<a class="logo" href="/"><span class="dot">D</span>DONALD<b>SHOP</b></a>
+<nav class="main"><a href="/" class="on">Accueil</a><a href="/catalogue">Catalogue</a><a href="/a-propos">À propos</a></nav>
+<div class="hd-actions">
+<button class="cart-btn" onclick="openCart()">Panier<i id="cn">0</i></button>
+<a class="btn btn-wa" href="https://wa.me/2290149662067?text=Bonjour%20Donald%20Shop%2C%20je%20souhaite%20commander." target="_blank" rel="noopener">WhatsApp</a>
+</div></div></header><main>
+<div class="page-head"><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> / À propos</p><h1>À propos de Donald Shop</h1></div></div>
+<section><div class="wrap about">
+<div><h2>Le bon produit, au bon prix,<br>livré chez vous.</h2>
+<p>Donald Shop vend des accessoires téléphone, de l'audio, des montres connectées et quelques essentiels du quotidien à Calavi, au Bénin.</p>
+<p>Chaque référence est choisie pour sa solidité et son prix. Nous refusons les contrefaçons et les articles qui tombent en panne au bout d'un mois : ce qui est en ligne est en stock et testé.</p>
+<p>La commande se fait simplement : vous choisissez, vous écrivez sur WhatsApp, nous confirmons le stock et le délai, vous payez à la réception.</p>
+<h3 style="margin-top:26px;font-size:19px">Nos engagements</h3>
+<div class="reassure"><span>✓ Prix affiché = prix payé, sans frais cachés</span><span>✓ Stock réel, mis à jour après chaque vente</span><span>✓ Livraison le jour même sur le campus et Hervier</span><span>✓ Échange sous 48 h si le produit ne convient pas</span></div></div>
+<div class="about-media"><img src="/assets/speaker.jpg" alt="Enceinte Bluetooth"></div>
+</div></section>
+<section class="band"><div class="wrap"><div><h2>Une question avant<br>de commander ?</h2><p>Écrivez-nous sur WhatsApp : nous répondons en moins d'une heure, de 8 h à 21 h.</p></div><div><a class="btn btn-wa" href="https://wa.me/2290149662067" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div></section>
+</main><footer><div class="wrap"><div class="cols">
+<div><div class="logo" style="color:#fff"><span class="dot" style="background:#fff;color:#0B1020">D</span>DONALD<b>SHOP</b></div>
+<p style="margin-top:12px;max-width:34ch">Accessoires téléphone, audio, montres et essentiels du quotidien, choisis pour durer. Livraison à Calavi et alentours.</p></div>
+<div><h4>Boutique</h4><div class="fl"><a href="/catalogue">Tout le catalogue</a><a href="/catalogue?c=accessoires">Accessoires téléphone</a><a href="/catalogue?c=audio">Audio</a><a href="/catalogue?c=montres">Montres</a><a href="/catalogue?c=style">Style</a></div></div>
+<div><h4>Contact</h4><div class="fl"><a href="https://wa.me/2290149662067" target="_blank" rel="noopener">WhatsApp : +229 01 49 66 20 67</a><a href="/a-propos">À propos</a><a href="/livraison">Livraison &amp; paiement</a></div></div>
+</div><div class="copy"><span>© 2026 Donald Shop · Calavi, Bénin</span><span>Paiement à la livraison · Réponse en moins d'une heure</span></div></div></footer>
+<div class="drawer" id="dr" onclick="if(event.target.id==='dr')closeCart()"><div class="panel">
+<h3>Votre panier</h3><div class="items" id="items"></div>
+<div class="foot"><div class="tot"><span>Total</span><span id="tot">0 FCFA</span></div>
+<button class="btn btn-wa" onclick="checkout()">Commander sur WhatsApp</button></div></div></div>
+<script src="/data.js"></script><script src="/app.js"></script></body></html>
